@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RBLX Hub Roblox Accounts</title>
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1f1f1f;
+    padding: 20px;
+    text-align: center;
+}
+
+header img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+h1 {
+    margin-top: 10px;
+    font-size: 2rem;
+    color: #4caf50;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.product-card {
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 280px;
+    text-align: center;
+    transition: transform 0.15s;
+    position: relative;
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.product-content {
+    padding: 15px;
+}
+
+.product-content h2 {
+    margin: 10px 0;
+    font-size: 1.4rem;
+    color: #4caf50;
+}
+
+.product-content p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.price {
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #ffd700;
+}
+
+.buy-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 18px;
+    background-color: #4caf50;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.buy-button:hover {
+    background-color: #45a049;
+}
+
+/* Winkelmand */
+.cart {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #1f1f1f;
+    padding: 15px;
+    border-radius: 10px;
+    width: 280px;
+}
+
+.cart h3 {
+    margin-top: 0;
+    color: #4caf50;
+}
+
+.cart ul {
+    list-style: none;
+    padding: 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.cart li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.cart button {
+    background-color: #e53935;
+    border: none;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 2px 6px;
+    font-size: 0.8rem;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.modal-content input, .modal-content select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+}
+
+.modal-content button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #4caf50;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.modal-content button:hover {
+    background-color: #45a049;
+}
+
+@media (max-width: 900px) {
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cart {
+        position: static;
+        width: 90%;
+        margin: 10px auto;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="https://i.postimg.cc/SQBh9FDB/𝐑𝐁𝐋𝐗-𝐇𝐮𝐛-(Transperant).png" alt="Website Logo">
+    <h1>Roblox Accounts</h1>
+	<h1>Discord: https://discord.gg/26Hkyn64hS</h1>
+</header>
+
+<div class="cart" id="cart">
+    <h3>Winkelmand</h3>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Totaal: €0</p>
+    <button id="checkout-btn">Bestelling afronden</button>
+</div>
+
+<main>
+    <div class="products">
+
+        <div class="product-card" data-name="𝐆𝐑𝐄𝐄𝐍𝐕𝐈𝐋𝐋𝐄" data-price="30">
+            <img src="https://i.postimg.cc/mzKT95w7/product1.png" alt="GREENVILLE">
+            <div class="product-content">
+                <h2>𝐆𝐑𝐄𝐄𝐍𝐕𝐈𝐋𝐋𝐄</h2>
+                <p>Starters Geld - $5,616,000</p>
+                <p>Producht Waarde: 42,120 Robux (€631)</p>
+                <p>Let op! op Dit Producht zit 40 Dagen Levertijd.</p>
+                <p class="price">€30</p>
+                <button class="buy-button">Toevoegen aan winkelmand</button>
+            </div>
+        </div>
+
+        <div class="product-card" data-name="𝐕𝐄𝐇𝐈𝐂𝐋𝐄 𝐋𝐄𝐆𝐄𝐍𝐃𝐒" data-price="20">
+            <img src="https://i.postimg.cc/t1Y0zzYG/product2.png" alt="VEHICLE LEGENDS">
+            <div class="product-content">
+                <h2>𝐕𝐄𝐇𝐈𝐂𝐋𝐄 𝐋𝐄𝐆𝐄𝐍𝐃𝐒</h2>
+                <p>Starter Geld - $13,000,000</p>
+                <p>Producht Waarde: 14,444 Robux (€216)</p>
+                <p>Let op! op Dit Producht zit 15 Dagen Levertijd.</p>
+                <p class="price">€20</p>
+                <button class="buy-button">Toevoegen aan winkelmand</button>
+            </div>
+        </div>
+
+        <div class="product-card" data-name="𝐃𝐑𝐈𝐕𝐈𝐍𝐆 𝐄𝐌𝐏𝐈𝐑𝐄" data-price="31">
+            <img src="https://i.postimg.cc/tYTLb5Nj/product3.png" alt="DRIVING EMPIRE">
+            <div class="product-content">
+                <h2>𝐃𝐑𝐈𝐕𝐈𝐍𝐆 𝐄𝐌𝐏𝐈𝐑𝐄</h2>
+                <p>Starter Geld - $20,000,000</p>
+                <p>Producht Waarde: 44,444 Robux (€666)</p>
+                <p>Let op! op Dit Producht zit 25 Dagen Levertijd.</p>
+                <p class="price">€31</p>
+                <button class="buy-button">Toevoegen aan winkelmand</button>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <h2>Bestelling afronden</h2>
+        <p id="modal-cart"></p>
+        <input type="email" id="email" placeholder="Uw email" required>
+        <input type="tel" id="phone" placeholder="Uw telefoonnummer" required>
+        <select id="contact-preference" required>
+            <option value="">Hoe wilt u contact ontvangen?</option>
+            <option value="Email">Email</option>
+            <option value="Telefoon">Telefoon</option>
+            <option value="Beide">Beide</option>
+        </select>
+        <button id="submit-order">Verstuur bestelling</button>
+        <p id="success-message" style="color: #4caf50; margin-top:10px;"></p>
+    </div>
+</div>
+
+<script>
+const webhookURL = "https://discord.com/api/webhooks/1457745749768142879/5Kvqo1EjgHuD70xokmy-ijBtTYlQWrLH384PuG_U0JbZ_BSy-or3NPW6yxYg4mKp5ag-";
+let cart = [];
+
+// Winkelmand bijwerken
+function updateCart() {
+    const cartItems = document.getElementById('cart-items');
+    const cartTotal = document.getElementById('cart-total');
+    cartItems.innerHTML = '';
+    let totaal = 0;
+    cart.forEach((item, index) => {
+        const li = document.createElement('li');
+        li.textContent = `${item.name} x${item.qty} - €${item.price * item.qty}`;
+        const verwijderBtn = document.createElement('button');
+        verwijderBtn.textContent = 'X';
+        verwijderBtn.onclick = () => {
+            cart.splice(index,1);
+            updateCart();
+        };
+        li.appendChild(verwijderBtn);
+        cartItems.appendChild(li);
+        totaal += item.price * item.qty;
+    });
+    cartTotal.textContent = `Totaal: €${totaal}`;
+}
+
+// Product toevoegen
+document.querySelectorAll('.buy-button').forEach(btn => {
+    btn.addEventListener('click', () => {
+        const card = btn.closest('.product-card');
+        const naam = card.dataset.name;
+        const prijs = parseFloat(card.dataset.price);
+        let bestaand = cart.find(i => i.name === naam);
+        if(bestaand){
+            if(bestaand.qty < 2){
+                bestaand.qty++;
+            } else {
+                alert('U kunt maximaal 2 van dit product toevoegen.');
+            }
+        } else {
+            cart.push({name: naam, price: prijs, qty:1});
+        }
+        updateCart();
+    });
+});
+
+// Checkout modal
+const modal = document.getElementById('modal');
+document.getElementById('checkout-btn').onclick = () => {
+    if(cart.length === 0){
+        alert('Uw winkelmand is leeg!');
+        return;
+    }
+    document.getElementById('modal-cart').textContent = cart.map(i => `${i.name} x${i.qty}`).join(', ');
+    modal.style.display = 'flex';
+};
+
+// Bestelling versturen
+document.getElementById('submit-order').onclick = () => {
+    const email = document.getElementById('email').value.trim();
+    const telefoon = document.getElementById('phone').value.trim();
+    const voorkeur = document.getElementById('contact-preference').value;
+
+    if(!voorkeur){
+        alert('Selecteer hoe u contact wilt ontvangen.');
+        return;
+    }
+
+    // Email validatie
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!emailRegex.test(email)){
+        alert('Vul een geldig emailadres in.');
+        return;
+    }
+
+    // Telefoon validatie
+    const phoneDigits = telefoon.replace(/[\s\-]/g, '');
+    const phoneRegex = /^\+?\d{8,15}$/;
+    if(!phoneRegex.test(phoneDigits)){
+        alert('Vul een geldig telefoonnummer in (minimaal 8 cijfers).');
+        return;
+    }
+
+    let bericht = `Nieuwe bestelling ontvangen!\nEmail: ${email}\nTelefoon: ${telefoon}\nVoorkeurscontact: ${voorkeur}\nProducten:\n`;
+    cart.forEach(item => {
+        bericht += `${item.name} x${item.qty} - €${item.price * item.qty}\n`;
+    });
+
+    fetch(webhookURL,{
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({content: bericht})
+    }).then(res=>{
+        if(res.ok){
+            document.getElementById('success-message').textContent = "Bestelling succesvol verzonden!";
+            cart=[];
+            updateCart();
+            setTimeout(()=>{modal.style.display='none';document.getElementById('success-message').textContent='';},2000);
+        } else {
+            alert("Er is iets fout gegaan bij het versturen.");
+        }
+    }).catch(err=>alert("Er is een fout opgetreden."));
+};
+
+// Modal sluiten bij klik buiten
+window.onclick = function(event){
+    if(event.target == modal){
+        modal.style.display='none';
+    }
+};
+</script>
+
+</body>
+</html>
